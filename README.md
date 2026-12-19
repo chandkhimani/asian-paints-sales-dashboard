@@ -534,7 +534,7 @@ Potential future improvements include:
   </a>
 </p>
 
-[Watch the complete dashboard demonstration](https://drive.google.com/file/d/1m4Xsk2hMf7V93ayez7yozEuJ9eNPAjXu/view?usp=sharing)
+https://drive.google.com/file/d/1rc_UFEB_80tRjGhXhyPStIVzcTOhAvLc/view?usp=sharing
 
 ---
 
